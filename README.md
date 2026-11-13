@@ -73,7 +73,7 @@ Member of team "bubar". Attempted challenges across categories, with a focus on 
 *Computer Network course project (AOL) · Team of 9 · BINUS University*
 
 *My contribution: IP addressing and Packet Tracer topology for floor 8*
-[![View Project Report](https://img.shields.io/badge/View%20Project%20Report-PDF-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/knaamrb/knaamrb/Projects/Project%20AOL%20Computer%20Network%20Kelompok%205.pdf)
+[![View Project Report](https://img.shields.io/badge/View%20Project%20Report-PDF-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/knaamrb/knaamrb/blob/main/Projects/Project%20AOL%20Computer%20Network%20Kelompok%205.pdf)
 
 Designed the network for three floors (3, 7, and 8) of a campus building, starting from a floor-plan inventory of every room's devices and ending with a working Cisco Packet Tracer simulation.
 
