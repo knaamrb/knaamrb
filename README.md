@@ -3,6 +3,7 @@
 # Ken Aryo Bramantyo
 
 **Cyber Security Student @ BINUS University**
+DevSecOps · Web Security · Network Design · Threat Modeling
 
 <a href="https://www.linkedin.com/in/ken-aryo/"><img src="https://img.shields.io/badge/LinkedIn-Ken%20Aryo%20Bramantyo-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:knabramantyo@gmail.com"><img src="https://img.shields.io/badge/Email-knabramantyo%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
@@ -23,13 +24,7 @@
 
 ## Profile Summary
 
-Cyber Security undergraduate at BINUS University focused on DevSecOps
-and web security. Built a containerized web service with a secured
-GitHub Actions pipeline (pip-audit, CodeQL, Trivy image scanning).
-Finalist in the IT Festival 2026 CTF and practicing web exploitation
-through CyLab Security Academy. Comfortable with Git, the Linux
-command line, Docker, Python, and PHP/Laravel. Also led a 35-person
-event committee and managed a budget of up to IDR 28 million.
+Cyber Security undergraduate at BINUS University focused on DevSecOps, web security, and the network foundations underneath them. Designed and addressed a multi-floor campus network in Cisco Packet Tracer (VLSM subnetting, static routing, DHCP), and built a containerized web service with a secured GitHub Actions pipeline (pip-audit, CodeQL, Trivy). Finalist in the IT Festival 2026 CTF. Trained in STRIDE threat modeling and risk analysis through coursework. Comfortable with Git, the Linux command line, Docker, Python, and PHP/Laravel. Also led a 35-person event committee and managed a budget of up to IDR 28 million.
 
 <div align="right"><a href="#ken-aryo-bramantyo">↑ Back to top</a></div>
 
@@ -47,23 +42,14 @@ event committee and managed a budget of up to IDR 28 million.
 
 ## Skills
 
-<!-- <p>
-<a href="https://en.wikipedia.org/wiki/C_(programming_language)"><img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C"></a>
-<a href="https://www.java.com"><img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"></a>
-<a href="https://www.python.org"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"></a>
-<a href="https://www.php.net"><img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP"></a>
-<a href="https://laravel.com"><img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel"></a>
-<a href="https://www.mysql.com"><img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"></a>
-<a href="https://github.com/features/actions"><img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"></a>
-<a href="https://www.docker.com"><img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"></a>
-</p> -->
-
-| Category | Technologies |
-| --- | --- |
-| **Security** | Web exploitation (CTF), pip-audit, CodeQL, Trivy |
-| **DevOps & Infrastructure** | Docker, Docker Compose, GitHub Actions, GitHub Container Registry, Nginx, Git, Linux (basic command line) |
-| **Programming** | Python, PHP, Java, C, HTML |
-| **Frameworks & Databases** | Laravel, MySQL |
+| Category | Skills | Evidence |
+| --- | --- | --- |
+| **Networking** | VLSM subnetting and IP planning, static routing, DHCP provisioning, Cisco Packet Tracer | [Campus Network Design](#campus-network-design-multi-floor-vlsm-addressing-and-static-routing) |
+| **Threat Modeling & Risk Analysis** | STRIDE threat modeling, risk analysis | Coursework |
+| **Security** | Web exploitation (CTF), pip-audit, CodeQL, Trivy | [CTF](#capture-the-flag-ctf), [B64 Translator](#b64-translator-containerized-web-service-with-secured-ci-pipeline) |
+| **DevOps & Infrastructure** | Docker, Docker Compose, GitHub Actions, GitHub Container Registry, Nginx, Git, Linux (basic command line) | [B64 Translator](#b64-translator-containerized-web-service-with-secured-ci-pipeline) |
+| **Programming** | Python, PHP, Java, C, HTML | |
+| **Frameworks & Databases** | Laravel, MySQL | |
 
 <div align="right"><a href="#ken-aryo-bramantyo">↑ Back to top</a></div>
 
@@ -82,6 +68,23 @@ Member of team "bubar". Attempted challenges across categories, with a focus on 
 
 ## Projects
 
+### Campus Network Design: Multi-Floor VLSM Addressing and Static Routing
+
+*Computer Network course project (AOL) · Team of 9 · BINUS University*
+
+*My contribution: IP addressing and Packet Tracer topology for floor 8*
+[![View Project Report](https://img.shields.io/badge/View%20Project%20Report-PDF-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/knaamrb/knaamrb/Projects/Project%20AOL%20Computer%20Network%20Kelompok%205.pdf)
+
+Designed the network for three floors (3, 7, and 8) of a campus building, starting from a floor-plan inventory of every room's devices and ending with a working Cisco Packet Tracer simulation.
+
+- **Inventory and topology:** Counted PCs, switches, routers, projectors, and servers per room (for example, 31 PCs, 1 switch, and 1 router across the floor 3 classrooms; 4 servers and 34 PCs in the floor 7 server room) and built one Packet Tracer topology per floor, grouping rooms into color-coded zones. Chose a hybrid star topology, combining star segments for flexibility and easy expansion.
+- **VLSM addressing:** Sized each subnet to its host count using the 2^n - 2 rule instead of one flat block. Floor 3 uses a single 192.168.0.0/22 (608 hosts, 1022 usable). Floor 7 splits 192.168.4.0 into a /23 computer lab (357 hosts), a /24 for classrooms, a /26 research center, and /27 subnets for the software lab and small lab. Each subnet has its network, gateway, broadcast, and usable host range documented.
+- **Static routing:** Configured routes manually and justified the choice: easier fault isolation, a smaller attack surface than dynamic routing, and lower device load for a topology that rarely changes.
+- **Verification:** Tested connectivity in Packet Tracer's simulation mode with ICMP ping scenarios between PCs across the topology.
+- **DHCP and application layer:** Documented how DHCP works (Discover, Offer, Request, Acknowledge), why automatic addressing prevents IP conflicts, and demonstrated a DHCP server topology in Packet Tracer. Presented the findings in a recorded video walkthrough.
+
+**Stack:** Cisco Packet Tracer, VLSM / IPv4 subnetting, static routing, DHCP
+
 ### B64 Translator: Containerized Web Service with Secured CI Pipeline
 
 *Server & Network Administration course project · Team of 4 · Feb 2026 – Jun 2026*
@@ -98,8 +101,6 @@ Member of team "bubar". Attempted challenges across categories, with a focus on 
 - Fixed two HIGH-severity CVEs flagged by Trivy by removing build tooling from the final image.
 
 **Stack:** Docker, Docker Compose, Nginx, Gunicorn, GitHub Actions, GHCR, Trivy, CodeQL, pip-audit (application: AI-generated Python/Flask)
-
-
 
 ### Capture The Flag (CTF)
 
@@ -119,7 +120,7 @@ Practice platform. Completed 23 beginner-level challenges, mostly web exploitati
 | Member Development (Kaderisasi) Activist | MT Al-Khawarizmi | Feb 2026 – Present |
 | Sponsorship Staff, TechFest | HIMTI | Apr 2026 – Jul 2026 |
 | Technical Equipment, Transportation & Security (PTTK) Staff, Hishot 2025 | HIMTI | Apr 2025 – Sep 2025 |
-| Web Development Activist | HIMTI | 2024 – 2025 |
+| Web Development Activist | HIMTI | Mar 2025 – Present |
 
 <details open>
 <summary><b>Project Manager, Eid al-Adha Event</b> &nbsp;·&nbsp; MT Al-Khawarizmi &nbsp;·&nbsp; Mar 2026 – May 2026</summary>
@@ -158,7 +159,7 @@ Practice platform. Completed 23 beginner-level challenges, mostly web exploitati
 
 <br>
 
-- Responsible for documenting meeting notes from sponsorship client meetings.
+- Documented meeting notes from sponsorship client meetings.
 
 </details>
 
@@ -166,7 +167,6 @@ Practice platform. Completed 23 beginner-level challenges, mostly web exploitati
 <summary><b>Technical Equipment, Transportation & Security (PTTK) Staff, Hishot 2025</b> &nbsp;·&nbsp; HIMTI &nbsp;·&nbsp; Apr 2025 – Sep 2025</summary>
 
 <br>
-
 
 - Guided attendees to prayer facilities and supervised the seminar room, ensuring attendees returned safely and on time.
 - Kept the seminar orderly, maintained the planned seating layout, and handed out microphones when needed.
@@ -176,11 +176,11 @@ Practice platform. Completed 23 beginner-level challenges, mostly web exploitati
 </details>
 
 <details>
-<summary><b>Web Development Activist</b> &nbsp;·&nbsp; HIMTI &nbsp;·&nbsp; Mar 2025 – present</summary>
+<summary><b>Web Development Activist</b> &nbsp;·&nbsp; HIMTI &nbsp;·&nbsp; Mar 2025 – Present</summary>
 
 <br>
-- Built an Events page in HTML as a practice project assigned by the
-  web development coordinator (not deployed to the live site).
+
+- Built an Events page in HTML as a practice project assigned by the web development coordinator (not deployed to the live site).
 
 </details>
 
