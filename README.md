@@ -14,7 +14,7 @@ DevSecOps · SOC & Log Analysis · Reverse Engineering & Binary Exploitation · 
 <a href="#profile-summary">Profile</a> &nbsp;|&nbsp;
 <a href="#education">Education</a> &nbsp;|&nbsp;
 <a href="#skills">Skills</a> &nbsp;|&nbsp;
-<a href="#achievements--certifications">Achievements & Certifications</a> &nbsp;|&nbsp;
+<a href="#certifications--virtual-experience">Certifications</a> &nbsp;|&nbsp;
 <a href="#projects">Projects</a> &nbsp;|&nbsp;
 <a href="#experience">Experience</a>
 
@@ -24,7 +24,7 @@ DevSecOps · SOC & Log Analysis · Reverse Engineering & Binary Exploitation · 
 
 ## Profile Summary
 
-Cyber Security undergraduate at BINUS University (Expected Graduation: 2028) focused on DevSecOps, SOC alert triage, reverse engineering & binary exploitation, and web/network security. Built a stateless `FastAPI` cryptographic password generator (`ChronoPass`) and a containerized `Flask`/Nginx service (`b64 Translator`), both backed by 3-stage GitHub Actions DevSecOps pipelines (`Bandit`, `CodeQL`, `pip-audit`, `Trivy`); documented Splunk SOC L1 phishing/firewall investigations with MITRE ATT&CK mapping, x86-64 binary analysis and `pwntools` stack overflow writeups, a Solidity Ethereum Sepolia dApp, and a multi-subnet Cisco VLSM/FLSM routing topology. Placed **6th (Top 20% of 30 teams)** in the IT Festival 2026 CTF, completed **25+ labs** on CyLab Security Academy, finished the Deloitte Australia Cyber Job Simulation (Forage), and led a 27-person committee managing an IDR 28M budget for 130+ beneficiaries.
+Cyber Security undergraduate at BINUS University (Expected Graduation: 2028) focused on DevSecOps, SOC alert triage, reverse engineering & binary exploitation, and web/network security. Built a stateless `FastAPI` cryptographic password generator (`ChronoPass`) backed by a 3-stage GitHub Actions DevSecOps pipeline (`Bandit`, `pip-audit`, `Trivy`); documented Splunk SOC L1 phishing/firewall investigations with MITRE ATT&CK mapping, x86-64 binary analysis and `pwntools` stack overflow writeups, a Solidity Ethereum Sepolia dApp, and a multi-subnet Cisco VLSM/FLSM routing topology. Completed **25+ labs** on CyLab Security Academy, finished the Deloitte Australia Cyber Job Simulation (Forage), and led a 27-person committee managing an IDR 28M budget for 130+ beneficiaries.
 
 <div align="right"><a href="#ken-aryo-bramantyo">↑ Back to top</a></div>
 
@@ -46,24 +46,17 @@ Cyber Security undergraduate at BINUS University (Expected Graduation: 2028) foc
 
 | Category | Skills | Evidence |
 | --- | --- | --- |
-| **Cybersecurity** | SOC L1 Alert Triage & SIEM Log Analysis (Splunk/SPL, MITRE ATT&CK, IoC Defanging), DevSecOps (CodeQL, Trivy, Bandit, pip-audit), Web Application Exploitation (OWASP Top 10, SQLi, XSS, Burp Suite), Network Penetration Testing (Nmap), Mobile Penetration Testing (Static & Dynamic Analysis), Reverse Engineering & Binary Exploitation (x64dbg, pwntools, x86-64 Assembly, Stack Buffer Overflows), Applied Cryptography (PBKDF2-HMAC-SHA256, HMAC-SHA256), CTF Problem Solving (Web, BinEx, Forensics — Wireshark), Security Fundamentals (CIA Triad), Threat Modeling (STRIDE) | [SOC L1 Reports](#soc-l1-alert-investigation-reports-tryhackme-soc-simulator), [ChronoPass](#chronopass--stateless-password-generator--devsecops-pipeline), [RevEng & BinEx Writeups](#reverse-engineering--binary-exploitation-writeups), [b64 Translator](#b64-translator--automated-devsecops-cicd-pipeline), [CyLab Labs](#cybersecurity-hands-on-labs--ctf-practice--cylab-security-academy) |
-| **OS, DevOps & Infrastructure** | Linux CLI (Bash), Windows, Docker, Docker Compose, GitHub Actions (CI/CD), Nginx, GitHub Container Registry (GHCR), Git | [ChronoPass](#chronopass--stateless-password-generator--devsecops-pipeline), [b64 Translator](#b64-translator--automated-devsecops-cicd-pipeline) |
+| **Cybersecurity** | SOC L1 Alert Triage & SIEM Log Analysis (Splunk/SPL, MITRE ATT&CK, IoC Defanging), DevSecOps (Trivy, Bandit, pip-audit), Web Application Exploitation (OWASP Top 10, SQLi, XSS, Burp Suite), Network Penetration Testing (Nmap), Mobile Penetration Testing (Static & Dynamic Analysis), Reverse Engineering & Binary Exploitation (x64dbg, pwntools, x86-64 Assembly, Stack Buffer Overflows), Applied Cryptography (PBKDF2-HMAC-SHA256, HMAC-SHA256), CTF Problem Solving (Web, BinEx, Forensics — Wireshark), Security Fundamentals (CIA Triad), Threat Modeling (STRIDE) | [SOC L1 Reports](#soc-l1-alert-investigation-reports-tryhackme-soc-simulator), [ChronoPass](#chronopass--stateless-password-generator--devsecops-pipeline), [RevEng & BinEx Writeups](#reverse-engineering--binary-exploitation-writeups), [CyLab Labs](#cybersecurity-hands-on-labs--ctf-practice--cylab-security-academy) |
+| **OS, DevOps & Infrastructure** | Linux CLI (Bash), Windows, Docker, GitHub Actions (CI/CD), Git | [ChronoPass](#chronopass--stateless-password-generator--devsecops-pipeline) |
 | **Networking** | Subnetting (VLSM and FLSM) & Routing | [Enterprise Network Routing](#enterprise-network-routing-topology-simulation-cisco) |
-| **Programming & Web** | Python, C, Java, PHP, HTML, Solidity, FastAPI, Flask, Next.js, pytest | [ChronoPass](#chronopass--stateless-password-generator--devsecops-pipeline), [b64 Translator](#b64-translator--automated-devsecops-cicd-pipeline), [Asset Logging dApp](#blockchain-based-asset-logging-dapp-ethereum-sepolia) |
+| **Programming & Web** | Python, C, Java, PHP, HTML, Solidity, FastAPI, Next.js, pytest | [ChronoPass](#chronopass--stateless-password-generator--devsecops-pipeline), [Asset Logging dApp](#blockchain-based-asset-logging-dapp-ethereum-sepolia) |
 | **Languages** | Indonesian (Native), English (Intermediate) | |
 
 <div align="right"><a href="#ken-aryo-bramantyo">↑ Back to top</a></div>
 
 ---
 
-## Achievements & Certifications
-
-### Honors & Awards
-
-- **6th Place (Team), Capture The Flag — IT Festival 2026** *(Top 20% out of 30 competing teams)* · `Sep 2026`
-  - Solved a Miscellaneous challenge in the qualification round with a 3-person team, advancing to the finals and placing 6th overall.
-
-### Certifications & Virtual Experience
+## Certifications & Virtual Experience
 
 - **Deloitte Australia — Cyber Job Simulation (Forage)** · `Nov 2026`
   - Analyzed simulated enterprise web activity logs to flag anomalous traffic and draft incident escalation recommendations.
@@ -105,17 +98,6 @@ Cyber Security undergraduate at BINUS University (Expected Graduation: 2028) foc
 - Audited `vuln.c` in CyLab Security Academy's `buffer-overflow-0` challenge to locate an unsafe `gets`/`strcpy` call, then wrote a Python `pwntools` exploit sending a 20-byte payload (16-byte buffer + 4-byte saved `EBP`) to trigger `SIGSEGV` and retrieve the flag.
 
 **Stack:** Python, C, x64dbg, pwntools, x86-64 Assembly
-
-### b64 Translator — Automated DevSecOps CI/CD Pipeline
-
-*Nov 2026*
-[![View Repository](https://img.shields.io/badge/View%20Repository-0969DA?style=flat-square&logo=github&logoColor=white)](https://github.com/knaamrb/b64-translator)
-
-- Containerized a Python Flask Base64 web service behind an Nginx reverse proxy using Docker Compose, with automated health checks and 4 API integration tests covering valid payloads and error cases.
-- Integrated a 3-stage DevSecOps pipeline in GitHub Actions combining dependency auditing (`pip-audit`), Python static analysis (`CodeQL` security-extended), and container image scanning (`Trivy`) to fail builds on fixable High or Critical vulnerabilities.
-- Set up a gated Continuous Delivery workflow pushing Buildx-cached Docker images to GitHub Container Registry (GHCR) on `master` only after tests and security scans pass, with least-privilege token permissions, pull-request concurrency cancellation, and commit-SHA action pinning.
-
-**Stack:** Python, Flask, Nginx, Docker Compose, GitHub Actions, CodeQL, Trivy, pip-audit
 
 ### Blockchain-Based Asset Logging dApp (Ethereum Sepolia)
 
